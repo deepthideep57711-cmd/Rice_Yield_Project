@@ -3,6 +3,7 @@ import joblib
 import numpy as np
 import os
 
+
 from pymongo import MongoClient
 from datetime import datetime
 
@@ -25,10 +26,9 @@ print("Model loaded successfully!")
 # =========================
 # CONNECT MONGODB
 # =========================
+MONGO_URI = os.environ.get("MONGO_URI")
 
-client = MongoClient(
-     os.environ.get("MONGO_URI")
-)
+client = MongoClient(MONGO_URI)
 
 db = client["rice_yield_db"]
 
