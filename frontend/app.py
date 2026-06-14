@@ -1,6 +1,7 @@
 import streamlit as st
 import requests
 import pandas as pd
+import os
 
 # =========================
 # PAGE CONFIG
@@ -186,8 +187,10 @@ st.sidebar.markdown(
 # LOAD COUNTRIES
 # =========================
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
 country_df = pd.read_csv(
-    "countries.csv"
+    os.path.join(BASE_DIR, "countries.csv")
 )
 
 countries = country_df['Country'].tolist()
