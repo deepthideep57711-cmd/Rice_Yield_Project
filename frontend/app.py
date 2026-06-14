@@ -405,7 +405,7 @@ if st.button("🚀 Predict Rice Yield"):
 
         response = requests.post(
 
-             "http://127.0.0.1:5000/predict",
+             "https://rice-yield-api.onrender.com/predict",
 
             json=input_data
 
@@ -581,7 +581,7 @@ try:
 
     history_response = requests.get(
 
-       "http://127.0.0.1:5000/history"
+       "https://rice-yield-api.onrender.com/history"
 
 
     )
